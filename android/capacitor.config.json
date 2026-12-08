@@ -1,0 +1,7 @@
+{
+  "appId": "com.bitpey.foxpipo",
+  "appName": "FOXPIPO",
+  "webDir": "www",
+  "backgroundColor": "#0A0E1A",
+  "server": { "androidScheme": "https" }
+}

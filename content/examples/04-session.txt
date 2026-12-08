@@ -1,0 +1,18 @@
+# EXAMPLE banner. To use it: copy 04-session.svg and 04-session.txt into content/banners/  (then run tools/build-content.py, or let the GitHub workflow do it).
+# The name "session" decides the default button: "ورود به سشن". Write button= only if you want a different button text.
+position=50% 30%
+
+[fa]
+kicker=سشن‌های معاملاتی
+title=زمان‌های طلایی بازار را از دست نده.
+text=بازشدن سشن‌های آسیا، لندن و نیویورک را ببین و ورود خود را برنامه‌ریزی کن.
+
+[en]
+kicker=TRADING SESSIONS
+title=Do not miss the golden hours of the market.
+text=See when the Asia, London and New York sessions open and plan your entries.
+
+[ar]
+kicker=جلسات التداول
+title=لا تفوّت الساعات الذهبية للسوق.
+text=تعرّف على مواعيد افتتاح جلسات آسيا ولندن ونيويورك وخطّط لدخولك.

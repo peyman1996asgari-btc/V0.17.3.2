@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script>
+      /* v0.17.2: mark app (APK / installed PWA) vs plain web, and dev mode, before first paint */
+      (function(){var d=document.documentElement,a=false,v=false;
+        try{a=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform())||matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}catch(e){}
+        try{v=/[?&]dev\b/.test(location.search)||localStorage.getItem('fp_dev')==='1';if(/[?&]dev\b/.test(location.search))localStorage.setItem('fp_dev','1');if(/[?&]dev=0/.test(location.search))localStorage.removeItem('fp_dev'),v=false}catch(e){}
+        if(a)d.classList.add('app-mode');if(v)d.classList.add('dev-mode')})();
+    </script>
+    <title>FOXPIPO</title>
+    <meta name="theme-color" content="#0A0E1A" />
+    <link rel="icon" type="image/png" href="icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&family=Exo+2:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/theme.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/drawer.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/live-price.css" />
+    <link rel="stylesheet" href="css/trades.css" />
+    <link rel="stylesheet" href="css/menu-effects.css" />
+    <link rel="stylesheet" href="css/brand.css" />
+    <link rel="stylesheet" href="css/toast.css" />
+    <link rel="stylesheet" href="css/fox.css" />
+    <link rel="stylesheet" href="css/hero3d.css" />
+    <link rel="stylesheet" href="css/aurora.css" />
+    <link rel="stylesheet" href="css/splash.css" />
+    <link rel="stylesheet" href="css/ticker.css" />
+    <link rel="stylesheet" href="css/articles.css" />
+    <link rel="stylesheet" href="css/session-box.css" />
+    <link rel="stylesheet" href="session-clock/src/session-clock.css" />
+  </head>
+  <body>
+    <!-- opening screen (black from the very first paint; removed by js/effects/splash.js) -->
+    <div id="splash"><video muted playsinline preload="auto"></video></div>
+    <div id="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div id="overlay" hidden></div>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <aside id="drawer" hidden>
+      <div class="drawer-h">
+        <div class="logo brand" role="img" aria-label="FOXPIPO"><span class="fx-logo"></span><span class="fx-pipo">PIPO</span></div>
+        <button class="tb" id="drawerClose" aria-label="close"><i class="ic" data-ic="close"></i></button>
+      </div>
+      <nav id="menu">
+        <button data-act="home"><i class="ic" data-ic="home"></i><span data-k="m_home"></span></button>
+        <button data-act="lab"><i class="ic" data-ic="calculator"></i><span data-k="nav_lab"></span></button>
+        <button data-act="sess"><i class="ic" data-ic="clock3"></i><span data-k="nav_sess"></span></button>
+        <button data-act="journal"><i class="ic" data-ic="book"></i><span data-k="m_journal"></span></button>
+        <button data-act="settings"><i class="ic" data-ic="settings"></i><span data-k="m_settings"></span></button>
+        <button data-act="broker"><i class="ic" data-ic="bank"></i><span data-k="m_broker"></span></button>
+        <button data-act="live"><i class="ic" data-ic="pulse"></i><span data-k="m_live"></span></button>
+        <button data-act="about"><i class="ic" data-ic="info"></i><span data-k="m_about"></span></button>
+        <button id="tst" data-act="test"><i class="ic" data-ic="flask"></i><span data-k="test"></span></button>
+        <button id="foxdemo"><i class="ic" data-ic="pulse"></i><span data-k="fox_test"></span></button>
+        <button id="fps30btn" type="button"><i class="ic" data-ic="pulse"></i><span id="fps30lbl"></span></button>
+      </nav>
+      <pre id="tr" hidden></pre>
+    </aside>
+
+    <main>
+      <header>
+        <div><button class="tb" id="menuBtn" aria-label="menu"><i class="ic" data-ic="menu"></i></button></div>
+        <div class="logo brand play" id="brand" role="img" aria-label="FOXPIPO"><span class="fx-logo"></span><span class="fx-word"><span>FOX</span></span><span class="fx-pipo">PIPO</span></div>
+        <div aria-hidden="true"></div>
+      </header>
+      <!-- v0.17.3: thin live price bar UNDER the menu/logo header (js/ui/ticker.js); #tkMsgs is the free area for future scrolling notes -->
+      <div id="ticker" role="status" aria-label="XAU/USD, BTC">
+        <div class="tk-in">
+          <span class="tk-i" id="tkXauRow"><b>XAU/USD</b><em id="tkXau">—</em><i class="tk-dot" id="tkXauDot"></i></span>
+          <span class="tk-sep" aria-hidden="true"></span>
+          <span class="tk-i" id="tkBtcRow"><b>BTC</b><em id="tkBtc">—</em><i class="tk-dot" id="tkBtcDot"></i></span>
+          <div class="tk-msgs" id="tkMsgs" hidden></div>
+        </div>
+      </div>
+      <!-- v0.17.3.2: session card under the price bar (js/ui/session-box.js) -->
+      <div id="sessionBox" class="sb" role="button" tabindex="0" hidden></div>
+
+
+      <!-- every page is injected here by views/*.view.js -->
+      <div id="views"></div>
+
+      <footer id="footer"></footer>
+    </main>
+    <dialog id="dailyRiskDialog" aria-labelledby="dailyRiskDialogTitle" aria-describedby="dailyRiskDialogMessage">
+      <h2 id="dailyRiskDialogTitle"></h2>
+      <p id="dailyRiskDialogMessage"></p>
+      <div class="risk-dialog-actions" id="dailyRiskDialogActions"></div>
+    </dialog>
+
+    <!-- Scripts: classic scripts, in this exact order. Every file ends with FP.mod('<its path>').
+         Adding a file = add its <script> line here (boot.js stays last). -->
+    <script src="js/core/fp.js"></script>
+    <script src="config/app.config.js"></script>
+    <script src="config/fox.config.js"></script>
+    <script src="js/core/utils.js"></script>
+    <script src="js/core/icons.js"></script>
+    <script src="js/i18n/i18n.js"></script>
+    <script src="config/sessions.config.js"></script>
+    <script src="js/i18n/lang.fa.js"></script>
+    <script src="js/i18n/lang.en.js"></script>
+    <script src="js/i18n/lang.ar.js"></script>
+    <script src="views/calc.view.js"></script>
+    <script src="views/lab.view.js"></script>
+    <script src="views/dev.view.js"></script>
+    <script src="views/settings.view.js"></script>
+    <script src="views/broker.view.js"></script>
+    <script src="views/journal.view.js"></script>
+    <script src="views/about.view.js"></script>
+    <script src="views/articles.view.js"></script>
+    <script src="js/logic/calc-core.js"></script>
+    <script src="js/logic/form.js"></script>
+    <script src="js/core/storage.js"></script>
+    <script src="js/data/hero-art.js"></script>
+    <script src="content/content.js"></script>
+    <script src="js/ui/hero-banner.js"></script>
+    <script src="js/ui/articles.js"></script>
+    <script src="js/ui/content-loader.js"></script>
+    <script src="js/ui/look.js"></script>
+    <script src="js/pages/dev-pages.js"></script>
+    <script src="js/pages/sessions-page.js"></script>
+    <script src="js/core/router.js"></script>
+    <script src="js/effects/fox-player.js"></script>
+    <script src="js/effects/menu-cubes.js"></script>
+    <script src="js/ui/look-controls.js"></script>
+    <script src="js/pages/settings.js"></script>
+    <script src="js/logic/price-feed.js"></script>
+    <script src="js/ui/price-card.js"></script>
+    <script src="js/ui/ticker.js"></script>
+    <script src="session-clock/src/session-defaults.js"></script>
+    <script src="session-clock/src/session-engine.js"></script>
+    <script src="session-clock/src/session-render.js"></script>
+    <script src="session-clock/src/session-adapters.js"></script>
+    <script src="js/ui/session-alerts.js"></script>
+    <script src="js/ui/session-box.js"></script>
+    <script src="js/logic/open-trades.js"></script>
+    <script src="js/logic/auto-close.js"></script>
+    <script src="js/logic/run.js"></script>
+    <script src="js/pages/journal.js"></script>
+    <script src="js/pages/journal-list.js"></script>
+    <script src="js/pages/journal-chart.js"></script>
+    <script src="js/pages/coming-soon.js"></script>
+    <script src="js/effects/hero3d.js"></script>
+    <script src="js/effects/particles-legacy.js"></script>
+    <script src="js/effects/particles.js"></script>
+    <script src="js/effects/page-fox.js"></script>
+    <script src="js/effects/splash.js"></script>
+    <script src="js/tests/tests.js"></script>
+    <script src="js/core/pwa.js"></script>
+    <script src="js/core/boot.js"></script>
+  </body>
+</html>

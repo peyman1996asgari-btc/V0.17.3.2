@@ -1,0 +1,96 @@
+# article texts. body = everything after the line "body=" inside a language section.
+# in the body: a blank line = new paragraph, "## " = heading, "- " = bullet.
+date=2026-12-07
+
+[fa]
+title=ریزش بیت‌کوین و دلایل آن
+summary=چرا بیت‌کوین گاهی تند و ناگهانی افت می‌کند؟ شش عامل اصلی: نقدینگی و نرخ بهره، لیکوئید شدن اهرم‌ها، خروج پول صندوق‌ها، اخبار قانونی و امنیتی، روان‌شناسی بازار و همبستگی با بازارهای جهانی.
+body=باز هم بیت‌کوین ریزش کرد؟ ریزش‌های تند برای بیت‌کوین عجیب نیستند؛ این دارایی ساعت‌به‌ساعت معامله می‌شود، بازار آن تعطیلی ندارد و بخش بزرگی از معاملاتش با اهرم انجام می‌شود. در ادامه، رایج‌ترین دلایلی که معمولاً پشت یک ریزش دیده می‌شوند را مرور می‌کنیم.
+
+## ۱. نقدینگی و نرخ بهره
+بیت‌کوین به‌شدت به «پول ارزان» حساس است. وقتی بانک‌های مرکزی نرخ بهره را بالا نگه می‌دارند یا نقدینگی را کم می‌کنند، دارایی‌های پرریسک از جمله رمزارزها جذابیت کمتری پیدا می‌کنند و بخشی از سرمایه به سمت اوراق و سپرده‌های کم‌ریسک می‌رود.
+
+## ۲. لیکوئید شدن معاملات اهرمی
+بخش بزرگی از معاملات رمزارز با اهرم باز می‌شود. وقتی قیمت چند درصد برخلاف جهت این معامله‌ها حرکت کند، صرافی‌ها پوزیشن‌ها را به‌اجبار می‌بندند. این بسته‌شدن‌های اجباری خودش فشار فروش تازه می‌سازد و ریزش را تندتر می‌کند؛ به این پدیده «آبشار لیکوئید شدن» می‌گویند.
+
+## ۳. خروج پول از صندوق‌ها و نهادها
+ورود صندوق‌های قابل‌معامله (ETF) و نهادها یکی از موتورهای صعود بوده است. وقتی جریان پول این ابزارها از ورودی به خروجی تبدیل شود، تقاضای مؤثر کم می‌شود و قیمت بدون حامی بزرگ می‌ماند.
+
+## ۴. اخبار قانون‌گذاری و امنیتی
+سخت‌گیری قانون‌گذاران، پرونده‌های حقوقی علیه صرافی‌ها، هک یا ورشکستگی یک پلتفرم بزرگ می‌تواند اعتماد را در چند ساعت از بین ببرد. حتی شایعهٔ این اخبار هم گاهی کافی است.
+
+## ۵. روان‌شناسی بازار و فروش سنگین
+ترس و طمع در بیت‌کوین شدیدتر از بازارهای سنتی است. فروش یک دارندهٔ بزرگ (نهنگ)، فروش ماینرها برای پوشش هزینه‌ها یا گسترش یک خبر منفی در شبکه‌های اجتماعی می‌تواند موجی از فروش هیجانی راه بیندازد.
+
+## ۶. همبستگی با بازار جهانی
+در دوره‌های «فرار از ریسک»، بیت‌کوین اغلب همراه با سهام فناوری افت می‌کند، نه برخلاف آن. بنابراین ریزش آن همیشه خبر مخصوص خودش را ندارد؛ گاهی بازتاب حال‌وهوای کل بازارهاست.
+
+## از این ریزش‌ها چه یاد بگیریم؟
+- ریزش به‌تنهایی نه نشانهٔ پایان است و نه فرصت قطعی؛ دلیل ریزش را بشناس.
+- اهرم بالا همان چیزی است که یک نوسان عادی را به حذف حساب تبدیل می‌کند؛ حجم معامله را از روی حد ضرر و ریسک درصدی حساب کن.
+- قبل از ورود، حد ضرر و نسبت سود به زیان را مشخص کن؛ ابزار «آزمایشگاه معاملات» همین کار را برایت انجام می‌دهد.
+- هر معامله را در ژورنال ثبت کن تا الگوی اشتباه‌های تکراری‌ات را ببینی.
+
+توجه: این نوشته آموزشی است و توصیهٔ خرید، فروش یا سرمایه‌گذاری نیست. عمداً عدد و تاریخ مشخصی در آن نیامده تا قدیمی نشود؛ برای وضعیت لحظه‌ای بازار به قیمت زندهٔ بالای صفحه و منابع خبری معتبر نگاه کن.
+
+[en]
+title=Why Bitcoin falls: the main reasons
+summary=Why does Bitcoin sometimes drop sharply? Six main factors: liquidity and rates, leverage liquidations, fund outflows, regulatory and security news, market psychology and global correlation.
+body=Bitcoin dropped again? Sharp falls are normal for Bitcoin: it trades around the clock, the market never closes, and a large part of the volume is leveraged. These are the most common reasons behind a drop.
+
+## 1. Liquidity and interest rates
+Bitcoin is very sensitive to cheap money. When central banks keep rates high or drain liquidity, risky assets such as crypto become less attractive and some capital moves to low-risk bonds and deposits.
+
+## 2. Liquidation of leveraged trades
+Many crypto trades are opened with leverage. When the price moves a few percent against them, exchanges close the positions by force. Those forced closes create fresh selling pressure and speed the fall up — the so-called liquidation cascade.
+
+## 3. Outflows from funds and institutions
+Exchange-traded funds (ETFs) and institutions have been one of the engines of the rally. When their money flow turns from inflow to outflow, effective demand shrinks and the price loses a big buyer.
+
+## 4. Regulatory and security news
+Tougher rules, legal cases against exchanges, a hack or the failure of a large platform can destroy confidence within hours. Even a rumour can be enough.
+
+## 5. Market psychology and heavy selling
+Fear and greed are stronger in Bitcoin than in traditional markets. A large holder (a "whale") selling, miners selling to cover costs, or a negative story spreading on social media can trigger a wave of emotional selling.
+
+## 6. Correlation with global markets
+In "risk-off" periods Bitcoin often falls together with tech stocks rather than against them. So a drop does not always have its own news; sometimes it just mirrors the mood of all markets.
+
+## What to take from these falls
+- A drop alone is neither the end nor a sure opportunity; understand why it dropped.
+- High leverage turns a normal swing into a wiped-out account; size every trade from the stop loss and a percentage risk.
+- Define the stop loss and reward-to-risk before entering; the Trading Lab does that calculation for you.
+- Record every trade in the journal so you can see the pattern of your repeated mistakes.
+
+Note: this text is educational and is not advice to buy, sell or invest. It deliberately has no specific numbers or dates so it does not go stale; for the current market use the live price at the top of the page and reliable news sources.
+
+[ar]
+title=هبوط البيتكوين وأسبابه
+summary=لماذا يهبط البيتكوين أحياناً بشكل حاد؟ ستة عوامل رئيسية: السيولة والفائدة، تصفية الرافعة، خروج أموال الصناديق، أخبار التنظيم والأمان، نفسية السوق والارتباط بالأسواق العالمية.
+body=هل تراجع البيتكوين من جديد؟ الهبوط الحاد ليس غريباً على البيتكوين: فهو يُتداول على مدار الساعة، وسوقه لا يُغلق، وجزء كبير من حجمه يتم بالرافعة المالية. هذه أشهر الأسباب وراء أي هبوط.
+
+## ١. السيولة وأسعار الفائدة
+البيتكوين حساس جداً للمال الرخيص. عندما تُبقي البنوك المركزية الفائدة مرتفعة أو تسحب السيولة، تقلّ جاذبية الأصول عالية المخاطر ومنها العملات الرقمية، ويتجه جزء من رأس المال إلى السندات والودائع منخفضة المخاطر.
+
+## ٢. تصفية الصفقات الممولة بالرافعة
+تُفتح كثير من صفقات العملات الرقمية بالرافعة. وعندما يتحرك السعر بضعة بالمئة عكسها تغلق المنصات المراكز بالقوة، فيولّد ذلك ضغط بيع جديداً ويسرّع الهبوط، وهو ما يسمى «شلال التصفية».
+
+## ٣. خروج الأموال من الصناديق والمؤسسات
+كان دخول الصناديق المتداولة (ETF) والمؤسسات أحد محركات الصعود. وعندما يتحول تدفق الأموال من دخول إلى خروج ينخفض الطلب الفعلي ويفقد السعر مشترياً كبيراً.
+
+## ٤. أخبار التنظيم والأمان
+تشديد القوانين أو قضايا ضد المنصات أو اختراق أو إفلاس منصة كبيرة قد يُنهي الثقة خلال ساعات. وقد تكفي الإشاعة وحدها أحياناً.
+
+## ٥. نفسية السوق والبيع الكثيف
+الخوف والطمع أشد في البيتكوين منه في الأسواق التقليدية. بيع حائز كبير («حوت») أو بيع المعدّنين لتغطية التكاليف أو انتشار خبر سلبي على وسائل التواصل قد يطلق موجة بيع عاطفية.
+
+## ٦. الارتباط بالأسواق العالمية
+في فترات «الهروب من المخاطرة» يهبط البيتكوين غالباً مع أسهم التقنية لا عكسها. لذلك لا يكون للهبوط خبر خاص دائماً؛ أحياناً هو انعكاس لمزاج الأسواق كلها.
+
+## ماذا نتعلم من هذه الهبوطات؟
+- الهبوط وحده ليس نهاية ولا فرصة مؤكدة؛ افهم سبب الهبوط.
+- الرافعة العالية تحوّل تذبذباً عادياً إلى حساب ممسوح؛ احسب حجم كل صفقة من وقف الخسارة ونسبة مخاطرة مئوية.
+- حدّد وقف الخسارة ونسبة العائد إلى المخاطرة قبل الدخول؛ مختبر التداول يقوم بهذا الحساب نيابة عنك.
+- سجّل كل صفقة في السجل لترى نمط أخطائك المتكررة.
+
+تنبيه: هذا النص تعليمي وليس نصيحة بالشراء أو البيع أو الاستثمار. تعمدنا ألا يتضمن أرقاماً أو تواريخ محددة كي لا يتقادم؛ للوضع اللحظي للسوق راجع السعر الحي أعلى الصفحة ومصادر الأخبار الموثوقة.

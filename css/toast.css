@@ -1,0 +1,3 @@
+      /* v0.16.6 toast + auto-close */
+      .toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:80;max-width:min(92vw,420px);padding:10px 16px;border-radius:12px;border:1px solid var(--gold);background:var(--card);color:var(--tx);font-size:13px;line-height:1.7;box-shadow:0 10px 30px -10px #000;text-align:center}
+      .toast[hidden]{display:none}.toast.ok{border-color:var(--ok)}.toast.bad{border-color:var(--bad)}

@@ -1,0 +1,20 @@
+# banner texts: three languages. feature = the part of the file name after NN- up to the first _ (decides the default button)
+position=50% 12%
+
+[fa]
+kicker=رشد و پیشرفت
+title=هر معامله یک تجربه؛ هر تجربه یک قدم به جلو.
+text=عملکردت را ثبت کن، اشتباهاتت را بشناس و با ژورنال معاملاتی منظم پیشرفت کن.
+button=مشاهده ژورنال معاملات
+
+[en]
+kicker=GROWTH & PROGRESS
+title=Every trade is experience. Every lesson moves you forward.
+text=Track your performance, review mistakes, and learn from a consistent trading journal.
+button=Open trade journal
+
+[ar]
+kicker=النمو والتقدم
+title=كل صفقة تجربة، وكل تجربة خطوة إلى الأمام.
+text=سجّل أداءك وتعرّف على أخطائك وتقدم مع سجل تداول منتظم.
+button=فتح سجل الصفقات

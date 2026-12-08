@@ -1,0 +1,20 @@
+# banner texts: three languages. feature = the part of the file name after NN- up to the first _ (decides the default button)
+position=50% 12%
+
+[fa]
+kicker=مدیریت ریسک
+title=اول سرمایه‌ات را حفظ کن؛ بعد به سود فکر کن.
+text=پیش از ورود به هر معامله، حجم، حد ضرر و میزان ریسک خود را دقیق محاسبه کن.
+button=شروع محاسبه ریسک
+
+[en]
+kicker=RISK MANAGEMENT
+title=Protect your capital before you think about profit.
+text=Before every trade, calculate your position size, stop loss, and risk.
+button=Calculate risk
+
+[ar]
+kicker=إدارة المخاطرة
+title=احمِ رأس مالك أولاً، ثم فكّر في الربح.
+text=قبل كل صفقة احسب حجمك ووقف خسارتك ومخاطرتك بدقة.
+button=ابدأ حساب المخاطرة

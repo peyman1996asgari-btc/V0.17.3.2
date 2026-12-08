@@ -1,0 +1,20 @@
+# banner texts: three languages. feature = the part of the file name after NN- up to the first _ (decides the default button)
+position=50% 12%
+
+[fa]
+kicker=آموزش و نظم معاملاتی
+title=معامله‌گری حرفه‌ای، با تصمیم‌های حساب‌شده آغاز می‌شود.
+text=با محاسبهٔ دقیق حجم ورود، حد ضرر و نسبت ریسک به بازده، آگاهانه‌تر معامله کن.
+button=ابزارهای معاملاتی
+
+[en]
+kicker=EDUCATION & DISCIPLINE
+title=Professional trading starts with measured decisions.
+text=Use position size, stop distance, and risk-to-reward to make a more informed plan.
+button=Trading tools
+
+[ar]
+kicker=التعليم والانضباط
+title=التداول الاحترافي يبدأ بقرارات مدروسة.
+text=استخدم حجم الدخول ومسافة الوقف ونسبة المخاطرة إلى العائد لوضع خطة أكثر وعياً.
+button=أدوات التداول

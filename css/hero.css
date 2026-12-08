@@ -1,0 +1,29 @@
+/* FOXPIPO v0.17.3.2 — home banners: picture on top (fully clear, nothing drawn over it), glass text panel BELOW it with title + text + button.
+   Scroll-snap strip (scroll / swipe / wheel / arrows), red + blue halo buttons, no backdrop-filter on purpose. */
+.hero-slider{position:relative;isolation:isolate;overflow:hidden;width:100%;margin:0 0 12px;border:1px solid color-mix(in srgb,#fff 16%,var(--line));border-radius:16px;background:color-mix(in srgb,var(--card) 70%,transparent);color:#fff;direction:ltr;
+  box-shadow:0 14px 36px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.18),inset 0 0 0 1px rgba(255,255,255,.04);outline:none}
+.hero-slider:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.hero-frame{position:relative;cursor:pointer}
+.hero-track{display:flex;align-items:stretch;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;-ms-overflow-style:none;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch}
+.hero-track::-webkit-scrollbar{display:none}
+.hero-slide{flex:0 0 100%;width:100%;display:flex;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
+.hero-image{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;background:var(--in);-webkit-user-drag:none;user-select:none}
+.hero-scrim{display:none}
+.hero-content{flex:1;position:relative;z-index:2;text-align:start;padding:12px 16px 14px;border-radius:0}
+.hero-glass{border-top:1px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.12) 0%,rgba(255,255,255,.04) 40%,rgba(10,14,26,.55) 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.2)}
+.hero-kicker{display:inline-block;color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.04em;margin-bottom:5px}
+.hero-content h2{font-size:clamp(17px,4.9vw,23px);line-height:1.5;margin:0 0 6px;color:#fff}
+.hero-content p{font-size:13px;line-height:1.8;color:rgba(255,255,255,.86);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* button: gradient that matches the site background, with a blue + red halo */
+.btn.hero-cta{margin-top:12px;min-height:44px;padding:8px 18px;color:#fff;font-weight:700;border:1px solid rgba(255,255,255,.26);
+  background:linear-gradient(135deg,color-mix(in srgb,var(--pri) 42%,var(--bg)) 0%,color-mix(in srgb,var(--bg) 90%,#fff) 50%,color-mix(in srgb,var(--comp) 42%,var(--bg)) 100%);
+  box-shadow:-6px 0 16px -4px color-mix(in srgb,var(--pri) 85%,transparent),6px 0 16px -4px color-mix(in srgb,var(--comp) 85%,transparent),0 5px 14px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.24);transition:box-shadow .25s,transform .15s,filter .2s}
+.btn.hero-cta:hover,.btn.hero-cta:focus-visible{filter:brightness(1.12);box-shadow:-8px 0 20px -3px var(--pri),8px 0 20px -3px var(--comp),0 5px 14px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn.hero-cta:active{transform:scale(.97)}
+.hero-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 12px 9px;background:rgba(10,14,26,.55);border-top:1px solid rgba(255,255,255,.08)}
+.hero-hint{flex:1;min-width:0;font-size:10px;color:rgba(255,255,255,.62);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero-hint:last-child{visibility:hidden}
+.hero-dots{display:flex;gap:8px;align-items:center;pointer-events:auto}
+.hero-dot{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.52);cursor:pointer;transition:width .45s ease,background .45s ease}
+.hero-dot[aria-current=true]{width:24px;border-radius:8px;background:var(--gold)}
+@media(prefers-reduced-motion:reduce){.hero-dot,.btn.hero-cta{transition:none!important}}

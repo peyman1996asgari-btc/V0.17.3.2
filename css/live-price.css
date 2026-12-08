@@ -1,0 +1,31 @@
+      /* live price card */
+      .livepx{position:relative;overflow:hidden;border:1px solid var(--gold);background:var(--card);background:linear-gradient(160deg,color-mix(in srgb,var(--gold) 18%,var(--card)),var(--card) 72%);box-shadow:0 8px 26px -14px var(--gold)}
+      .livepx[hidden]{display:none}
+      .livepx::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+      .lp-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+      .lp-sym{display:flex;align-items:center;gap:6px;font-weight:700;color:var(--gold);direction:ltr}
+      .lp-state{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:3px 10px;border-radius:20px;border:1px solid var(--line);color:var(--mu);background:var(--in)}
+      .lp-state::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mu)}
+      .livepx[data-st=live] .lp-state{color:var(--ok);border-color:var(--ok)}
+      .livepx[data-st=live] .lp-state::before{background:var(--ok);animation:lpPulse 1.6s ease-out infinite}
+      .livepx[data-st=stale] .lp-state{color:var(--warn);border-color:var(--warn)}
+      .livepx[data-st=stale] .lp-state::before{background:var(--warn)}
+      .livepx[data-st=manual] .lp-state{color:var(--gold);border-color:var(--gold)}
+      .livepx[data-st=manual] .lp-state::before{background:var(--gold)}
+      .lp-price{direction:ltr;text-align:center;font-size:40px;font-weight:800;letter-spacing:.5px;line-height:1.2;margin:10px 0 2px;font-variant-numeric:tabular-nums;color:var(--tx);transition:color .3s}
+      .lp-price.up{animation:lpUp .9s ease-out}.lp-price.down{animation:lpDown .9s ease-out}
+      .lp-refresh{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:var(--in);color:var(--gold);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+      .lp-refresh .ic{width:22px;height:22px}
+      .lp-refresh.spin .ic{animation:lpSpin .8s linear infinite}
+      @keyframes lpSpin{to{transform:rotate(360deg)}}
+      .lp-err{color:var(--bad)!important}
+      .open-cap{font-size:13px;color:var(--mu);line-height:1.7}
+      .btn.obuy{background:var(--ok);border-color:var(--ok);color:var(--bg);font-weight:700}
+      .btn.osell{background:var(--bad);border-color:var(--bad);color:var(--bg);font-weight:700}
+      .lp-meta{text-align:center;color:var(--mu);font-size:12px;min-height:18px;margin-bottom:10px}
+      .lp-edit{display:flex;align-items:flex-end;gap:8px}
+      .lp-edit>div{flex:1;min-width:0}
+      @keyframes lpPulse{0%{box-shadow:0 0 0 0 var(--ok)}100%{box-shadow:0 0 0 8px transparent}}
+      @keyframes lpUp{0%{color:var(--ok)}100%{color:var(--tx)}}
+      @keyframes lpDown{0%{color:var(--bad)}100%{color:var(--tx)}}
+      @media(prefers-reduced-motion:reduce){.livepx[data-st=live] .lp-state::before,.lp-price.up,.lp-price.down{animation:none}}

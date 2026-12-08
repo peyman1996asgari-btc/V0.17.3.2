@@ -1,0 +1,17 @@
+/* FOXPIPO v0.17.2 — aurora background + particle network layer
+   files: css/aurora.css, js/effects/particles.js   (switch: config/app.config.js -> flags.aurora / flags.particles)
+   Sits BEHIND the content (z-index 0, pointer-events none); main is z-index 1. Colours come from --au1..4 in css/theme.css. */
+#aurora{position:fixed;top:0;left:0;right:0;height:62vh;z-index:0;pointer-events:none;overflow:hidden;
+  -webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+#aurora i{position:absolute;display:block;top:-12%;height:130%;width:34%;border-radius:50%;filter:blur(38px);opacity:var(--au-op);will-change:transform;transform:rotate(18deg)}
+#aurora i:nth-child(1){left:-6%;background:var(--au1);animation:auA 14s ease-in-out infinite alternate}
+#aurora i:nth-child(2){left:22%;background:var(--au2);animation:auB 18s ease-in-out infinite alternate}
+#aurora i:nth-child(3){left:50%;background:var(--au3);animation:auA 22s ease-in-out infinite alternate-reverse}
+#aurora i:nth-child(4){left:74%;width:22%;background:var(--au4);opacity:calc(var(--au-op)*.55);animation:auB 16s ease-in-out infinite alternate}
+/* particle network canvas: transparent, fixed, never blocks clicks, does not tint the site background */
+#fxnet{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
+@keyframes auA{to{transform:translateX(-9vw) rotate(12deg) scaleY(1.08)}}
+@keyframes auB{to{transform:translateX(10vw) rotate(24deg) scaleY(.92)}}
+html:not(.fx-on) #aurora{display:none}
+html.fx-low #aurora i{filter:blur(22px);animation:none}
+@media (prefers-reduced-motion:reduce){#aurora i{animation:none}}

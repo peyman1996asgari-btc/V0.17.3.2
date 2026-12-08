@@ -1,0 +1,5 @@
+/* FOXPIPO — fox layer on top of the menu (animations stay attached to the menu while the page scrolls) */
+.mq-stage{position:relative;margin:0 0 14px;overflow-x:clip}
+.mq-stage .mq{margin:0}
+.fox-layer{position:absolute;left:0;right:0;top:0;height:0;z-index:6;pointer-events:none;overflow:visible}
+.fox-layer canvas{position:absolute;pointer-events:none}

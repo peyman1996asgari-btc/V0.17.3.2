@@ -1,0 +1,28 @@
+      /* v0.16.6 FOXPIPO animated logo */
+      .logo.brand{display:flex;justify-content:center;align-items:center;cursor:pointer;-webkit-tap-highlight-color:transparent;user-select:none;line-height:1}
+      /* v0.17.3: the PNG has transparent side padding (visible part = x 40..216 of 256). The box is trimmed to the visible width and the image is shifted by the same amount,
+         so the logo keeps EXACTLY the same size/look while the gap to PIPO shrinks; the gap scales with the screen width and the pair stays centred. */
+      .fx-logo{flex:none;width:31.63px;height:58px;margin-inline-end:clamp(4px,1.9vw,9px);background:url(../icons/logo-header.png) -7.19px 50%/46px 46px no-repeat;filter:drop-shadow(0 0 7px color-mix(in srgb,var(--gold) 45%,transparent))}
+      .drawer-h .fx-logo{width:22px;height:40px;margin-inline-end:clamp(3px,1.4vw,6px);background-position:-5px 50%;background-size:32px 32px}
+      .fx-pipo{color:var(--gold)}
+      .fx-word{display:grid;grid-template-columns:0fr;opacity:0;color:var(--tx)}
+      .fx-word>span{overflow:hidden;white-space:nowrap;min-width:0;display:block}
+      .brand.play .fx-word{opacity:1;grid-template-columns:1fr;animation:foxEat 2.7s cubic-bezier(.7,0,.3,1) 1.1s forwards}
+      .brand.play .fx-word>span{transform-origin:left center;animation:foxLetters 2.7s cubic-bezier(.7,0,.3,1) 1.1s forwards}
+      .brand.play .fx-logo{animation:foxIn .9s ease-out both,foxGlide 2.7s cubic-bezier(.7,0,.3,1) 1.1s both,foxLand .8s ease-out 3.6s}
+      .brand.play .fx-pipo{animation:pipoGlow 1.1s ease-out 3.5s}
+      @keyframes foxEat{0%{grid-template-columns:1fr;opacity:1}80%{opacity:.45}100%{grid-template-columns:0fr;opacity:0}}
+      @keyframes foxLetters{0%{transform:translateX(0) scaleX(1);filter:blur(0);letter-spacing:3px}100%{transform:translateX(-16px) scaleX(.2);filter:blur(3px);letter-spacing:-3px}}
+      @keyframes foxIn{0%{opacity:0;scale:.55}100%{opacity:1;scale:1}}
+      @keyframes foxGlide{0%{transform:translateX(-34px) rotate(-9deg)}55%{transform:translateX(-6px) rotate(4deg)}100%{transform:translateX(0) rotate(0)}}
+      @keyframes foxLand{0%{scale:1}35%{scale:1.22}100%{scale:1}}
+      @keyframes pipoGlow{0%{text-shadow:0 0 0 transparent}40%{text-shadow:0 0 16px var(--gold),0 0 4px var(--gold)}100%{text-shadow:0 0 0 transparent}}
+      @media (prefers-reduced-motion:reduce){.brand.play .fx-word{opacity:0;grid-template-columns:0fr;animation:none}.brand.play .fx-word>span,.brand.play .fx-logo,.brand.play .fx-pipo{animation:none}}
+
+      .logo.brand .fx-pipo,.logo.brand .fx-word{position:relative;top:3px}   /* v0.17.2: optical alignment with the taller logo */
+      .logo.brand .fx-pipo{margin-right:-3px}   /* v0.17.3: cancel the trailing letter-spacing so the logo + PIPO pair is optically centred */
+
+      /* v0.17.2: logo lettering = Exo 2, white -> pale-gold gradient  */
+      .logo.brand .fx-pipo,.logo.brand .fx-word{font-family:'Exo 2','Vazirmatn',system-ui,sans-serif;font-weight:800;letter-spacing:3px;
+        background:linear-gradient(180deg,#FFFFFF 0%,#FBF1D0 48%,#EBCB7C 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+      @keyframes pipoGlow{0%{filter:drop-shadow(0 0 0 transparent)}40%{filter:drop-shadow(0 0 8px rgba(235,203,124,.9))}100%{filter:drop-shadow(0 0 0 transparent)}}

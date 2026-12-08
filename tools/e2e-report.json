@@ -1,0 +1,367 @@
+[
+ {
+  "test": "tools/check.py",
+  "ok": true,
+  "info": "OK: all files present, complete and valid (58 scripts, 19 css)"
+ },
+ {
+  "test": "boot: no JS errors, version 0.17.3.2",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "all modules registered (no red banner)",
+  "ok": true,
+  "info": "58"
+ },
+ {
+  "test": "formula tests (previous 29)",
+  "ok": true,
+  "info": "29/29 passed"
+ },
+ {
+  "test": "all 12 pages open without JS error",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "trade forms only in Lab, none on home",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "Lab calculation produces output",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "menu cubes built (Lab + Journal + 5 dev pages, doubled)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "dev menu items visible with ?dev",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "dev menu items hidden without ?dev",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "web: no splash",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "light theme removed (no switch, no data-theme, no css rule)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "old saved theme=light is ignored (stays dark)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "ticker shows XAU/USD + BTC (mocked live sources) with green dots",
+  "ok": true,
+  "info": "{'x': '2,650.55', 'b': '97,123.45', 'xd': 'tk-dot live', 'bd': 'tk-dot live', 'top': 76, 'h': 34}"
+ },
+ {
+  "test": "price bar sits UNDER the menu/logo header (not at the top)",
+  "ok": true,
+  "info": "[76, 70]"
+ },
+ {
+  "test": "ticker free message area works",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "ticker with failing sources: shows dash + red dot, no crash",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "3D scene removed by default (no stage3d, flag hero3d kept = false)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "?fx=old: legacy particles + 3D scene + hero blur back",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "new mode: no backdrop-filter on hero",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "particles ramp up gradually at start (not all at once)",
+  "ok": true,
+  "info": "[45, 90, 183]"
+ },
+ {
+  "test": "strong device stays on quality level 0, no changes",
+  "ok": true,
+  "info": "1.7129262624032582"
+ },
+ {
+  "test": "lines per frame stay under the level-0 cap while touching",
+  "ok": true,
+  "info": "760"
+ },
+ {
+  "test": "particle canvas ignores clicks, no JS errors",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "forced quality level 1: fewer particles, lines under cap",
+  "ok": true,
+  "info": "[159, 734, 1.5]"
+ },
+ {
+  "test": "forced quality level 2: fewer particles, lines under cap",
+  "ok": true,
+  "info": "[96, 262, 1.01]"
+ },
+ {
+  "test": "forced quality level 3: fewer particles, lines under cap",
+  "ok": true,
+  "info": "[47, 57, 0.75]"
+ },
+ {
+  "test": "auto quality steps down when frames are slow (20x CPU slowdown)",
+  "ok": true,
+  "info": "[3, [1, 2, 3]]"
+ },
+ {
+  "test": "hysteresis: no step-up right after recovery (needs a long calm period)",
+  "ok": true,
+  "info": "3"
+ },
+ {
+  "test": "?dev&fps30=1: particles draw ~30 fps (screen runs 60)",
+  "ok": true,
+  "info": "29.0"
+ },
+ {
+  "test": "fps30 is ignored without ?dev (not default)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "banners: 3 slides from content/, no prev/next buttons, scroll-snap",
+  "ok": true,
+  "info": "3"
+ },
+ {
+  "test": "banner button: gradient + blue and red halo",
+  "ok": true,
+  "info": "color(srgb 0.184314 0.54902 1 / 0.85) -6px 0px 16px -4px, color(srgb 1 0.352941 0.431373 /"
+ },
+ {
+  "test": "mouse wheel moves to next banner, dots follow",
+  "ok": true,
+  "info": "1"
+ },
+ {
+  "test": "wheel back goes to previous banner",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "scroll / swipe position is followed by dots",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "banner 3 button opens the journal",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "banner 1 button opens Trading Lab",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "banner: picture fully clear on top; title, text and button below it (16:9, no overlay)",
+  "ok": true,
+  "info": "{'imgBottom': 483.5, 'textTop': 483.5, 'h2Top': 523.7, 'btnTop': 645.8, 'ratio': 1.8, 'slideBottom': 703.8, 'btnBottom': 689.8, 'over': False}"
+ },
+ {
+  "test": "session card is under the price bar: clock, status, 5 session dots, countdown to New York",
+  "ok": true,
+  "info": "{'vis': True, 'top': 120, 'tkb': 110, 'chips': 5, 'time': '14:16:17', 'cd': '02:13:42', 'lab': '\u062a\u0627 \u0634\u0631\u0648\u0639 \u0628\u0627\u0632\u0627\u0631 \u0646\u06cc\u0648\u06cc\u0648\u0631\u06a9'}"
+ },
+ {
+  "test": "Monday 30 min before NY open: no warning yet, countdown ~00:30:00",
+  "ok": true,
+  "info": "{'h': True, 'cd': '00:30:00', 'lab': '\u062a\u0627 \u0634\u0631\u0648\u0639 \u0628\u0627\u0632\u0627\u0631 \u0646\u06cc\u0648\u06cc\u0648\u0631\u06a9'}"
+ },
+ {
+  "test": "10 min before NY open: high-volume warning (before) + countdown ~00:10:00",
+  "ok": true,
+  "info": "{'h': False, 'k': 'before', 't': '\u0647\u0634\u062f\u0627\u0631: \u0628\u0627\u0632\u0627\u0631 \u0646\u06cc\u0648\u06cc\u0648\u0631\u06a9 \u0646\u0632\u062f\u06cc\u06a9 \u0628\u0627\u0632 \u0634\u062f\u0646 \u0627\u0633\u062a\u061b \u062d\u062c\u0645 \u0645\u0639\u0627\u0645\u0644\u0627\u062a \u0648 \u0646\u0648\u0633\u0627\u0646 \u0645\u0639\u0645\u0648\u0644\u0627\u064b \u0628\u0627\u0644\u0627 \u0645\u06cc\\u200c\u0631\u0648\u062f. \u062d\u062c\u0645 \u0645\u0639\u0627\u0645\u0644\u0647 \u0648 \u062d\u062f \u0636\u0631\u0631 \u0631\u0627 \u0627\u0632 \u0642\u0628\u0644 \u0628\u0631\u0631\u0633\u06cc \u06a9\u0646\u06cc\u062f.', 'cd': '00:10:00'}"
+ },
+ {
+  "test": "NY open (first hour): warning (open) in card + price-bar line, NY chip lit, countdown to close",
+  "ok": true,
+  "info": "{'h': False, 'k': 'open', 'lab': '\u062a\u0627 \u067e\u0627\u06cc\u0627\u0646 \u0628\u0627\u0632\u0627\u0631 \u0646\u06cc\u0648\u06cc\u0648\u0631\u06a9', 'tk': '\u0647\u0634\u062f\u0627\u0631: \u0628\u0627\u0632\u0627\u0631 \u0646\u06cc\u0648\u06cc\u0648\u0631\u06a9 \u0628\u0627\u0632 \u0634\u062f\u061b \u062d\u062c\u0645 \u0645\u0639\u0627\u0645\u0644\u0627\u062a \u0628\u0627\u0644\u0627\u0633\u062a \u0648 \u0627\u062e\u0628\u0627\u0631 \u0622\u0645\u0631\u06cc\u06a9\u0627 \u0645\u06cc\\u200c\u062a\u0648\u0627\u0646\u062f \u0646\u0648\u0633\u0627\u0646 \u0634\u062f\u06cc\u062f \u0627\u06cc\u062c\u0627\u062f \u06a9\u0646\u062f. \u0628\u0627 \u0627\u062d\u062a\u06cc\u0627\u0637 \u0648 \u0631\u06cc\u0633\u06a9 \u0645\u0634\u062e\u0635 \u0645\u0639\u0627\u0645\u0644\u0647 \u06a9\u0646\u06cc\u062f.\u0647\u0634\u062f\u0627\u0631: \u0628\u0627\u0632\u0627\u0631 \u0646\u06cc\u0648\u06cc\u0648\u0631\u06a9 \u0628\u0627\u0632 \u0634\u062f\u061b \u062d\u062c\u0645 \u0645\u0639\u0627\u0645\u0644\u0627\u062a \u0628\u0627\u0644\u0627\u0633\u062a \u0648 \u0627\u062e\u0628\u0627\u0631 \u0622\u0645\u0631\u06cc\u06a9\u0627 \u0645\u06cc\\u200c\u062a\u0648\u0627\u0646\u062f \u0646\u0648\u0633\u0627\u0646 \u0634\u062f\u06cc\u062f \u0627\u06cc\u062c\u0627\u062f \u06a9\u0646\u062f. \u0628\u0627 \u0627\u062d\u062a\u06cc\u0627\u0637 \u0648 \u0631\u06cc\u0633\u06a9 \u0645\u0634\u062e\u0635 \u0645\u0639\u0627\u0645\u0644\u0647 \u06a9\u0646\u06cc\u062f.', 'open': '1'}"
+ },
+ {
+  "test": "after the first hour: warning disappears (card + price bar)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "warning text follows the language (English)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "tap on the card opens the Sessions page (clock module mounted, warning on top)",
+  "ok": true,
+  "info": "{'vis': True, 'mounted': True, 'al': True, 'tl': True}"
+ },
+ {
+  "test": "session card is hidden on the Sessions page (no duplicate), shown on home",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "card is back on the home page after leaving",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "leaving the Sessions page unmounts it and the home card keeps ticking",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "build-content.py adds new banner + article",
+  "ok": true,
+  "info": "content/content.js written: 4 banners, 2 articles"
+ },
+ {
+  "test": "new banner appears with default button \u00ab\u0648\u0631\u0648\u062f \u0628\u0647 \u0633\u0634\u0646\u00bb",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "session banner button opens the sessions page",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "new article becomes the latest; the Bitcoin article moves to the archive",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "article reader renders heading + bullets",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "NO BUILD: new article 05.txt + 05.svg appears (latest) and opens",
+  "ok": true,
+  "info": "\u0645\u0642\u0627\u0644\u0647\u0654 \u0622\u067e\u0644\u0648\u062f\u06cc \u0628\u062f\u0648\u0646 build"
+ },
+ {
+  "test": "NO BUILD: edited text of the existing article shows (archive), picture replaced",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "NO BUILD: new banner 06.txt + 06.svg appears with default button \u00ab\u0648\u0631\u0648\u062f \u0628\u0647 \u0633\u0634\u0646\u00bb",
+  "ok": true,
+  "info": "4"
+ },
+ {
+  "test": "home: shipped featured article = \u00ab\u0631\u06cc\u0632\u0634 \u0628\u06cc\u062a\u200c\u06a9\u0648\u06cc\u0646 \u0648 \u062f\u0644\u0627\u06cc\u0644 \u0622\u0646\u00bb, archive section present",
+  "ok": true,
+  "info": "\u0631\u06cc\u0632\u0634 \u0628\u06cc\u062a\u200c\u06a9\u0648\u06cc\u0646 \u0648 \u062f\u0644\u0627\u06cc\u0644 \u0622\u0646"
+ },
+ {
+  "test": "article opens: image, headings, bullets, back button",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "article back button returns home",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "language en: banners + articles re-render",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "language ar: banners + articles re-render",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "logo + PIPO centred and close at 360px",
+  "ok": true,
+  "info": "{'gap': 6.8, 'off': 1.5, 'vw': 360, 'logoW': 31.6}"
+ },
+ {
+  "test": "logo + PIPO centred and close at 390px",
+  "ok": true,
+  "info": "{'gap': 7.4, 'off': 1.5, 'vw': 390, 'logoW': 31.6}"
+ },
+ {
+  "test": "logo + PIPO centred and close at 430px",
+  "ok": true,
+  "info": "{'gap': 8.2, 'off': 1.5, 'vw': 430, 'logoW': 31.6}"
+ },
+ {
+  "test": "logo + PIPO centred and close at 768px",
+  "ok": true,
+  "info": "{'gap': 9, 'off': 1.5, 'vw': 768, 'logoW': 31.6}"
+ },
+ {
+  "test": "app: splash shows poster on black first, heavy work waits",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "app: clip starts only after it is fully loaded",
+  "ok": true,
+  "info": "{'p': False, 't': 2.9219, 'rs': 4}"
+ },
+ {
+  "test": "app: after the splash, particles + cubes + ticker start",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "test": "app: unreachable video -> app is not stuck, enters directly",
+  "ok": true,
+  "info": "0.3"
+ },
+ {
+  "test": "app: very slow video -> falls back after ~8 s and enters the app",
+  "ok": true,
+  "info": "8.5"
+ },
+ {
+  "test": "single file under file://: boots, banners + article image inlined, no JS error",
+  "ok": true,
+  "info": "[]"
+ },
+ {
+  "test": "install icons + manifest + capacitor background = site background #0A0E1A",
+  "ok": true,
+  "info": "{(10, 14, 26)}"
+ }
+]

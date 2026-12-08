@@ -1,0 +1,34 @@
+/* FOXPIPO — 3D gold ingot stage (first screen). Colours come from the theme variables only. */
+.stage3d{position:relative;height:196px;margin:0 0 12px;border-radius:16px;overflow:hidden;border:1px solid var(--line);touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none;
+  background:radial-gradient(120% 90% at 50% 105%,color-mix(in srgb,var(--gold) 20%,transparent),transparent 62%),linear-gradient(180deg,color-mix(in srgb,var(--card) 30%,transparent),color-mix(in srgb,var(--in) 42%,transparent));}   /* v0.17.3: the glass blur was removed (cost); the translucent background stays. ?fx=old brings the blur back (rule below) */
+html.fx-old .stage3d{-webkit-backdrop-filter:blur(1.5px);backdrop-filter:blur(1.5px)}
+.stage3d:active{cursor:grabbing}
+.s3-glow{position:absolute;left:50%;top:46%;width:240px;height:240px;margin:-120px 0 0 -120px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--gold) 38%,transparent),transparent);filter:blur(6px);animation:s3glow 4s ease-in-out infinite alternate}
+@keyframes s3glow{to{opacity:.55;transform:scale(1.12)}}
+.s3-persp{position:absolute;inset:0;perspective:760px;perspective-origin:50% 36%}
+.s3-scene{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transform:translateY(6px) rotateX(-12deg)}
+.s3-floor{position:absolute;width:760px;height:760px;left:-380px;top:-380px;transform:translateY(52px) rotateX(90deg);
+  background:repeating-linear-gradient(0deg,color-mix(in srgb,var(--gold) 55%,transparent) 0 1px,transparent 1px 38px),repeating-linear-gradient(90deg,color-mix(in srgb,var(--gold) 40%,transparent) 0 1px,transparent 1px 38px);
+  -webkit-mask-image:radial-gradient(closest-side,#000 35%,transparent 100%);mask-image:radial-gradient(closest-side,#000 35%,transparent 100%);animation:s3grid 5s linear infinite}
+@keyframes s3grid{to{background-position:0 38px,0 0}}
+.s3-c{position:absolute;left:-6px;top:calc(52px - var(--h));width:12px;height:var(--h);transform:translate3d(var(--x),0,var(--z))}
+.s3-c i{display:block;width:100%;height:100%;border-radius:3px;transform-origin:50% 100%;animation:s3p var(--d,3s) ease-in-out infinite alternate}
+.s3-c.up i{background:linear-gradient(180deg,var(--ok),color-mix(in srgb,var(--ok) 45%,transparent));box-shadow:0 0 10px color-mix(in srgb,var(--ok) 55%,transparent)}
+.s3-c.dn i{background:linear-gradient(180deg,var(--bad),color-mix(in srgb,var(--bad) 45%,transparent));box-shadow:0 0 10px color-mix(in srgb,var(--bad) 55%,transparent)}
+@keyframes s3p{from{transform:scaleY(.55)}to{transform:scaleY(1.12)}}
+.s3-ingot{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d}
+.s3-ingot .f{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;color:color-mix(in srgb,var(--gold) 30%,#000);text-shadow:0 1px 0 color-mix(in srgb,var(--gold) 60%,#fff);backface-visibility:hidden;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--gold) 55%,#fff),var(--gold) 48%,color-mix(in srgb,var(--gold) 55%,#000));box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--gold) 70%,#fff),inset 0 0 18px color-mix(in srgb,var(--gold) 50%,#000);border-radius:4px}
+.s3-ingot .f b{font:800 18px/1 Vazirmatn,sans-serif;letter-spacing:3px}
+.s3-ingot .f small{font:700 9px/1.4 Vazirmatn,sans-serif;letter-spacing:2px;opacity:.85}
+.s3-ingot .fr,.s3-ingot .bk{width:132px;height:42px;left:-66px;top:-21px}
+.s3-ingot .fr{transform:translateZ(33px)}.s3-ingot .bk{transform:rotateY(180deg) translateZ(33px)}
+.s3-ingot .lf,.s3-ingot .rt{width:66px;height:42px;left:-33px;top:-21px;filter:brightness(.8)}
+.s3-ingot .rt{transform:rotateY(90deg) translateZ(66px)}.s3-ingot .lf{transform:rotateY(-90deg) translateZ(66px)}
+.s3-ingot .tp,.s3-ingot .bt{width:132px;height:66px;left:-66px;top:-33px}
+.s3-ingot .tp{transform:rotateX(90deg) translateZ(21px);filter:brightness(1.12)}.s3-ingot .tp b{font-size:26px;letter-spacing:0}
+.s3-ingot .bt{transform:rotateX(-90deg) translateZ(21px);filter:brightness(.6)}
+.s3-tag{position:absolute;left:12px;bottom:10px;display:flex;align-items:baseline;gap:8px;direction:ltr;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--bg) 70%,transparent);border:1px solid var(--line);font-size:12px;color:var(--mu)}
+.s3-tag b{color:var(--gold);font-size:15px}
+:root[dir=rtl] .s3-tag{left:auto;right:12px}
+@media (prefers-reduced-motion:reduce){.s3-glow,.s3-floor,.s3-c i{animation:none}}
